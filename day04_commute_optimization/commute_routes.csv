@@ -1,0 +1,4 @@
+route_id,name,departure,arrival,total_duration,buffer_minutes,num_changes,cost_per_trip,cost_weekly,cost_monthly,cost_annual,annual_commute_hours,daily_commute_hours,annual_commute_days,is_safe_buffer
+1,Route 1: Piccadilly Direct,06:17,07:57,100,3,2,5.0,15.0,64.95,780.0,520.0,3.3333333333333335,21.666666666666668,False
+2,Route 2: Via Ashton & Stockport,06:17,07:57,100,3,3,5.0,15.0,64.95,780.0,520.0,3.3333333333333335,21.666666666666668,False
+3,Route 3: Early Start via Ashton & Stockport,05:55,07:45,110,15,3,5.0,15.0,64.95,780.0,572.0,3.6666666666666665,23.833333333333332,True
